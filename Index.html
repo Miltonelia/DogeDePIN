@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DogeDePIN | El Mapa Humano de Solana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient { background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%); }
+        .card-bg { background: rgba(30, 41, 59, 0.5); backdrop-filter: blur(10px); }
+        .copy-box { background: #1e293b; border: 1px border-slate-700; }
+    </style>
+</head>
+<body>
+    <nav class="p-6 flex justify-between items-center border-b border-slate-800 sticky top-0 bg-slate-900/80 backdrop-blur-md z-50">
+        <div class="flex items-center space-x-2">
+            <span class="text-2xl font-bold text-yellow-500 tracking-tighter">DogeDePIN</span>
+        </div>
+        <div class="hidden md:flex space-x-6 items-center font-medium">
+            <a href="#map" class="hover:text-yellow-500 transition">Red</a>
+            <a href="#buy" class="hover:text-yellow-500 transition">Cómo Comprar</a>
+            <a href="https://x.com/dogedepin" target="_blank" class="text-xl hover:text-blue-400"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://jup.ag/swap/SOL-CmYGR1Lz8eKPnVR6ouxpKR2TWpapMwsEq7ejWTsfpump" target="_blank" class="bg-yellow-500 text-black px-5 py-2 rounded-full font-bold hover:bg-yellow-400 transition">Comprar $DOGEDEPIN</a>
+        </div>
+    </nav>
+
+    <section class="hero-gradient py-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">Mapeando el <span class="text-yellow-500">ADN Humano</span> en Solana</h1>
+            <p class="text-xl text-slate-400 mb-8">
+                DogeDePIN es la infraestructura física descentralizada preferida por los humanos. Menos bots, más constructores.
+            </p>
+            
+            <div class="copy-box p-4 rounded-xl mb-10 flex flex-col md:flex-row items-center justify-between max-w-2xl mx-auto border border-yellow-500/30">
+                <span class="text-xs uppercase font-bold text-yellow-500 mb-2 md:mb-0">Contract Address (CA):</span>
+                <code class="text-sm break-all text-slate-300 mx-4">CmYGR1Lz8eKPnVR6ouxpKR2TWpapMwsEq7ejWTsfpump</code>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="TU_LINK_DE_TALLY_AQUI" class="bg-yellow-500 text-black text-lg font-bold py-4 px-10 rounded-2xl hover:scale-105 transition shadow-lg shadow-yellow-500/20">
+                    Registrar mi Wallet 🐶
+                </a>
+                <a href="#buy" class="bg-slate-800 border border-slate-700 py-4 px-10 rounded-2xl font-bold hover:bg-slate-700 transition">
+                    Guía de Compra
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="buy" class="py-20 px-6 bg-slate-900/50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 text-yellow-500">¿Cómo unirse a la red?</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-bg p-8 rounded-3xl border border-slate-800 text-center">
+                    <div class="w-16 h-16 bg-yellow-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-wallet text-2xl text-yellow-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">1. Descarga Phantom</h3>
+                    <p class="text-slate-400 mb-6 text-sm">Crea una billetera en la billetera líder de Solana. Guarda bien tu frase semilla.</p>
+                    <a href="https://phantom.com/" target="_blank" class="text-yellow-500 font-bold border-b border-yellow-500 hover:text-yellow-400">Phantom.com <i class="fas fa-external-link-alt ml-1"></i></a>
+                </div>
+
+                <div class="card-bg p-8 rounded-3xl border border-slate-800 text-center">
+                    <div class="w-16 h-16 bg-yellow-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-coins text-2xl text-yellow-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">2. Consigue $SOL</h3>
+                    <p class="text-slate-400 mb-6 text-sm">Envía Solana (SOL) a tu nueva billetera Phantom desde cualquier exchange o compra directamente.</p>
+                    <div class="text-xs text-slate-500">Necesitarás SOL para el intercambio y el gas.</div>
+                </div>
+
+                <div class="card-bg p-8 rounded-3xl border border-slate-800 text-center border-yellow-500/50 scale-105 shadow-xl shadow-yellow-500/5">
+                    <div class="w-16 h-16 bg-yellow-500 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-exchange-alt text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">3. Swap en Jupiter</h3>
+                    <p class="text-slate-400 mb-6 text-sm">Pega nuestro CA y cambia tus SOL por $DOGEDEPIN al mejor precio disponible.</p>
+                    <a href="https://jup.ag/swap/SOL-CmYGR1Lz8eKPnVR6ouxpKR2TWpapMwsEq7ejWTsfpump" target="_blank" class="inline-block bg-yellow-500 text-black px-6 py-3 rounded-xl font-bold hover:bg-yellow-400 transition">Ir a Jupiter.ag</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center border-t border-slate-800">
+        <div class="flex justify-center space-x-6 mb-8 text-2xl text-slate-400">
+            <a href="https://x.com/dogedepin" target="_blank" class="hover:text-white"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://jup.ag/" target="_blank" class="hover:text-white"><i class="fas fa-chart-line"></i></a>
+        </div>
+        <p class="text-slate-500 text-sm">© 2026 DogeDePIN Protocol. El futuro de la infraestructura es humano.</p>
+        <p class="text-[10px] text-slate-700 mt-4 max-w-xs mx-auto">CA: CmYGR1Lz8eKPnVR6ouxpKR2TWpapMwsEq7ejWTsfpump</p>
+    </footer>
+</body>
+</html>
